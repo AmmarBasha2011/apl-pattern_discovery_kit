@@ -1,20 +1,20 @@
 {
-  "name": "pattern_discovery_kit",
-  "package": "pattern-discovery-kit",
-  "version": "1.0.0",
-  "title": "مكتبة pattern_discovery_kit — مكتبة patrick للغة APL للغة APL",
-  "description": "مكتبة patrick للغة APL. كلمات عربية للغة APL تلف حزمة patrick.",
-  "entry": "pattern_discovery_kit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pattern-discovery-kit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pattern_discovery_kit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pattern_discovery_kit"
+ "name": "pattern_discovery_kit",
+ "package": "pattern-discovery-kit",
+ "version": "1.0.0",
+ "title": "مكتبة pattern_discovery_kit للغة APL",
+ "description": "مكتبة patrick للغة APL. كلمات عربية للغة APL تلف حزمة patrick.",
+ "entry": "pattern_discovery_kit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pattern-discovery-kit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pattern_discovery_kit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pattern_discovery_kit"
 }
