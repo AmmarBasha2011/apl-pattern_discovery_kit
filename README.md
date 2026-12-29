@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pattern_discovery_kit للغة APL
 
 مكتبة patrick للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `patrick`.
